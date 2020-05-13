@@ -1,3 +1,5 @@
+NPBG uses a technique called offscreen rendering to train models on headless hosts. It allows to generate datasets on-line to save disk space and avoid generating new datasets when the neural network input data format has changed.
+
 ### DynamicDataset
 
 To fit descriptor points we use `DynamicDataset` class. This class internally calls OpenGL procedures to render point clouds on-line when data loader iterates trough the dataset. `DynamicDataset` has to be provided with:
